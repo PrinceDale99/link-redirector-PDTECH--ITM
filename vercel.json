@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://studio--studio-2106634702-d7d3f.us-central1.hosted.app",
+      "permanent": true
+    }
+  ]
+}
